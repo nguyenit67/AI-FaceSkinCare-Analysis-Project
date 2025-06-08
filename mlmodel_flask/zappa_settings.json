@@ -1,0 +1,25 @@
+{
+    "dev": {
+        "app_function": "app_aws.app",
+        "aws_region": "ap-southeast-1",
+        "exclude": [
+            "boto3",
+            "dateutil",
+            "botocore",
+            "s3transfer",
+            "concurrent"
+        ],
+        "profile_name": "default",
+        "project_name": "mlmodel-flask",
+        "runtime": "python3.10",
+        "s3_bucket": "beautiq-faceskin-analysis-bucket",
+        "environment_variables": {
+            "S3_BUCKET_NAME": "beautiq-faceskin-analysis-bucket"
+        },
+        "use_venv": true,
+        "timeout_seconds": 30,
+        "memory_size": 512,
+        "keep_warm": false,
+        "use_apigateway": true
+    }
+}

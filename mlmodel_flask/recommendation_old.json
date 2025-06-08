@@ -1,0 +1,122 @@
+{
+    "Acne": {
+        "vi_symtomp_name": "Mụn",
+        "suggested_resolution": "Rửa mặt bằng sữa rửa mặt...",
+        "recommended_products": [
+            {
+                "product_name": "Kem nghệ Thái Dương",
+                "product_description": "Kem nghệ và Vitamin Thái Dương Nano Bạc 20g giúp dưỡng da, nhanh liền sẹo, hạn chế và hỗ trợ làm mờ các vết sẹo, thâm, nám, vết bỏng nhẹ. Góp phần giúp da nhanh liền hơn do tổn thương bởi lang ben, hắc lào, thuỷ đậu, zona thần kinh, nước ăn tay, chân…",
+                "product_image": "https://cdn.nhathuoclongchau.com.vn/unsafe/768x0/filters:quality(90)/https://cms-prod.s3-sgn09.fptcloud.com/00010455_thai_duong_kem_nghe_td_20g_5160_5aff_large_91e0edd536.JPG",
+                "product_link": "https://nhathuoclongchau.com.vn/duoc-my-pham/thai-duong-kem-nghe-td-20g-16436.html"
+            },
+            {
+                "product_name": "Gel trị mụn Fixderma Fcl Alpha-Beta Acne Gel",
+                "product_description": "Fixderma FCL Alpha Beta Acne Gel giúp làm hạn chế sự phát triển mụn trứng cá và mụn đầu đen trên da mặt​​​​​. Giúp tẩy tế bào da chết và làm thông thoáng lỗ chân lông.",
+                "product_image": "https://cdn.nhathuoclongchau.com.vn/unsafe/768x0/filters:quality(90)/https://cms-prod.s3-sgn09.fptcloud.com/00029928_fixderma_fcl_alpha_beta_acne_gel_30ml_gel_rua_mat_duong_da_dac_tri_ngan_ngua_mun_trung_ca_va_mun_4639_6111_large_48681577cd.jpg",
+                "product_link": "https://nhathuoclongchau.com.vn/duoc-my-pham/fixderma-fcl-alpha-beta-acne-gel-30ml-gel-cham-soc-da-mat-danh-cho-da-mun-trung-ca-va-mun-dau-den-30195.html"
+            },
+            {
+                "product_name": "Tinh chất giảm mụn DHC Acne Control Spots Essence EX",
+                "product_description": "Sản phẩm làm dịu làn da bị hư tổn, cung cấp dưỡng chất và độ ẩm, cải thiện độ đàn hồi, chống nhăn da",
+                "product_image": "https://cdn.bestme.vn/images/bestme/w_850xh_850/ctkm-web-2024-07-05t164039.png",
+                "product_link": "https://bestme.vn/products/tinh-chat-duong-dhc-acne-control-spots-essence-ex"
+            }
+        ]
+    },
+    "SkinRedness": {
+        "vi_symtomp_name": "Đỏ da mặt",
+        "suggested_resolution": "Rửa mặt bằng sữa rửa mặt...",
+        "recommended_products": [
+            {
+                "product_name": "Gel Ceradan Soothing",
+                "product_description": "Ceradan® Soothing Gel có tác dụng làm dịu da, dành cho da ngứa, mẩn đỏ.",
+                "product_image": "https://cdn.nhathuoclongchau.com.vn/unsafe/768x0/filters:quality(90)/https://cms-prod.s3-sgn09.fptcloud.com/00022011_ceradan_soothing_gel_hyphens_10g_1563_6165_large_12a0533a51.jpg",
+                "product_link": "https://nhathuoclongchau.com.vn/duoc-my-pham/ceradan-soothing-gel-hyphens-10g-22359.html"
+            },
+            {
+                "product_name": "La Roche-Posay Cicaplast Baume B5",
+                "product_description": "Kem dưỡng da giúp làm dịu và giúp phục hồi làn da La Roche-Posay Laboratoire Dermatologique Cicaplast Baume B5+ phù hợp cho trẻ em và trẻ sơ sinh là sản phẩm kem dưỡng phục hồi đa công dụng, mọi làn da. Với công thức mới ứng dụng công nghệ hệ vi sinh vật trên da, giúp phục hồi hàng rào cấp ẩm trên bề mặt da, khôi phục da sau 1 giờ. Thành phần an toàn kể cả cho da em bé",
+                "product_image": "https://cdn.nhathuoclongchau.com.vn/unsafe/768x0/filters:quality(90)/https://cms-prod.s3-sgn09.fptcloud.com/IMG_9629_8628daed64.jpg",
+                "product_link": "https://nhathuoclongchau.com.vn/duoc-my-pham/la-roche-posay-cicaplast-baume-b5-40-ml-kem-duong-lam-diu-phuc-hoi-lan-da-tre-em-va-tre-so-sinh.html"
+            },
+            {
+                "product_name": "Skinceuticals Metacell Renewal B3",
+                "product_description": "Skinceuticals Metacell Renewal B3 Chứa niacinamide (vitamin B3) giúp cải thiện tình trạng đỏ da và tăng cường độ đàn hồi",
+                "product_image": "https://bizweb.dktcdn.net/thumb/1024x1024/100/415/053/products/chua-co-ten-tin-cua-ban-2025-04-21t115755-348.png?v=1745212664413",
+                "product_link": "https://pharmacosmetics-vn.com/skinceuticals-metacell-renewal-b3-sua-duong-chuyen-biet-giup-da-cang-min-giam-kich-ung-ho-tro-tai-tao-da-va-bong-troc-da"
+            }
+        ]
+    },
+    "DrySkin": {
+        "vi_symtomp_name": "Da khô",
+        "suggested_resolution": "Rửa mặt bằng sữa rửa mặt...",
+        "recommended_products": [
+            {
+                "product_name": "Sữa dưỡng ẩm da CeraVe Moisturising Lotion",
+                "product_description": "Sữa dưỡng ẩm da CeraVe Moisturising Lotion có tác dụng cung cấp độ ẩm và phục hồi cho da khô. Sản phẩm giúp duy trì độ ẩm và giảm thiểu các vấn đề về khô da, mất nước và kích ứng. Sự kết hợp giữa ceramides và hyaluronic acid giúp cải thiện cấu trúc của da, duy trì độ ẩm và giúp giữ ẩm lâu dài trên bề mặt da.",
+                "product_image": "https://cdn.nhathuoclongchau.com.vn/unsafe/768x0/filters:quality(90)/https://cms-prod.s3-sgn09.fptcloud.com/00503097_5d8db9dc8d.jpg",
+                "product_link": "https://nhathuoclongchau.com.vn/duoc-my-pham/sua-duong-the-danh-cho-da-thuong-kho-va-rat-kho-cerave-moisturising-lotion-236-ml.html"
+            },
+            {
+                "product_name": "Serum Vichy Mineral 89",
+                "product_description": "Serum Vichy Mineral 89 Tăng cường độ ẩm và củng cố hàng rào bảo vệ da",
+                "product_image": "https://media.hcdn.vn/catalog/product/p/r/promotions-auto-duong-chat-khoang-co-dac-vichy-mineral-89-phuc-hoi-bao-ve-da-30ml_qWYWHfPJxcA7D3tt_img_50x50_6fe371_fit_center.png",
+                "product_link": "https://hasaki.vn/san-pham/duong-chat-khoang-co-dac-vichy-mineral-89-phuc-hoi-bao-ve-da-30ml-68824.html"
+            },
+            {
+                "product_name": "Kem dưỡng Embryolisse Lait-Crème Concentré",
+                "product_description": "Sữa Dưỡng Ẩm Embryolisse Siêu Phục Hồi Da Lait-Crème Concentré là sản phẩm kem dưỡng đa năng đến từ thương hiệu Embryolisse của Pháp, với các thành phần tự nhiên lành tính, không gây dị ứng, hỗ trợ cấp nước, giữ ẩm cho làn da luôn căng bóng, mềm mịn và rạng rỡ. Kết cấu sản phẩm dạng kem sữa, phù hợp làm lớp lót trước trang điểm, kem dưỡng ẩm hoặc mặt nạ dưỡng da, mang lại sự thoải mái cho cả những làn da khô & nhạy cảm nhất",
+                "product_image": "https://media.hcdn.vn/catalog/product/f/a/facebook-dynamic-kem-sieu-duong-am-embryolisse-ho-tro-phuc-hoi-da-75ml-1743760013_img_80x80_d200c5_fit_center.jpg",
+                "product_link": "https://hasaki.vn/san-pham/kem-sieu-duong-am-embryolisse-ho-tro-phuc-hoi-da-75ml-94529.html"
+            }
+        ]
+    },
+    "NormalSkin": {
+        "vi_symtomp_name": "Da thường",
+        "suggested_resolution": "Rửa mặt bằng sữa rửa mặt...",
+        "recommended_products": [
+            {
+                "product_name": "Sữa rửa mặt tẩy trang Hatomugi Reihaku Hatomugi W Cleansing Foam",
+                "product_description": "Sữa rửa mặt tẩy trang Reihaku Hatomugi W Cleansing Foam 130g là sản phẩm có công thức đặc biệt giúp làm sạch lớp trang điểm cùng bụi bẩn, dầu thừa và tế bào chết hiệu quả. Đồng thời, sự kết hợp của chiết xuất Ý dĩ đặc trưng sẽ giúp dưỡng sáng đều màu da.",
+                "product_image": "https://cdn.nhathuoclongchau.com.vn/unsafe/768x0/filters:quality(90)/https://cms-prod.s3-sgn09.fptcloud.com/00503324_sua_rua_mat_tay_trang_reihaku_hatomugi_w_cleansing_foam_130g_4340_63ed_large_04b889b69d.jpg",
+                "product_link": "https://nhathuoclongchau.com.vn/duoc-my-pham/sua-rua-mat-tay-trang-reihaku-hatomugi-w-cleansing-foam-130g-37625.html"
+            },
+            {
+                "product_name": "Sữa rửa mặt Kiehl’s Ultra Facial Cleanser",
+                "product_description": " Sữa rửa mặt Kiehl’s Ultra Facial Cleanser giúp làm sạch nhẹ nhàng mà không làm mất đi độ ẩm tự nhiên của da.",
+                "product_image": "https://cdn.chiaki.vn/unsafe/0x480/left/top/smart/filters:quality(75)/https://chiaki.vn/upload/product/2021/08/sua-rua-mat-tao-bot-kiehl-s-ultra-facial-cleanser-cho-moi-loai-da-612ddd1370983-31082021144107.jpeg",
+                "product_link": "https://chiaki.vn/sua-rua-mat-tao-bot-kiehl-s-ultra-facial-cleanser-cho-moi-loai-da"
+            },
+            {
+                "product_name": "Mặt nạ dưỡng ẩm Laneige Water Sleeping Mask",
+                "product_description": "Mặt Nạ Ngủ LANEIGE Water Sleeping Mask_EX 2021 là phiên bản cải tiến mới nhất của dòng mặt nạ ngủ nổi tiếng Water Sleeping Mask đến từ thương hiệu mỹ phẩm cao cấp Laneige của Hàn Quốc, với công nghệ Sleeping Micro Biome™ & Pro-Biotics Complex giúp dưỡng ẩm và tăng khả năng tự vệ của da, hỗ trợ phục hồi sự cân bằng hệ vi sinh trên da trong suốt đêm dài, giúp da tươi mới, căng tràn sức sống hơn mỗi khi thức dậy.",
+                "product_image": "https://media.hcdn.vn/catalog/product/f/a/facebook-dynamic-mat-na-ngu-laneige-cung-cap-nuoc-70ml-1739508677_img_80x80_d200c5_fit_center.jpg",
+                "product_link": "https://hasaki.vn/san-pham/mat-na-ngu-laneige-cung-cap-nuoc-70ml-983.html"
+            }
+        ]
+    },
+    "OilySkin": {
+        "vi_symtomp_name": "Da dầu",
+        "suggested_resolution": "Rửa mặt bằng sữa rửa mặt...",
+        "recommended_products": [
+            {
+                "product_name": "Sữa rửa mặt Cetaphil Oily Skin Cleanser",
+                "product_description": "Sữa rửa mặt Centaphil Oily Skin Cleanser là sữa rửa mặt giúp làm sạch nhẹ nhàng, thích hợp cho da dầu nhạy cảm.",
+                "product_image": "https://cdn.nhathuoclongchau.com.vn/unsafe/768x0/filters:quality(90)/https://cms-prod.s3-sgn09.fptcloud.com/TUK_05784_a5a1480a0a.jpg",
+                "product_link": "https://nhathuoclongchau.com.vn/duoc-my-pham/sua-rua-mat-cho-da-dau-nhay-cam-cetaphil-oily-skin-cleanser-125-ml-1.html"
+            },
+            {
+                "product_name": "Mặt nạ đất sét Kiehl’s Rare Earth Deep Pore Cleansing Masque",
+                "product_description": "Mặt nạ đất sét Rare Earth Deep Pore Cleansing Masque là một trong những sản phẩm bán chạy nhất của thương hiệu KIEHL'S, giúp se khít lỗ chân lông và giảm mụn hiệu quả, được điều chế từ Đất Sét Trắng Amazon. Mặt nạ đất sét giúp làm sạch da, loại bỏ tạp chất, kiềm dầu và se khít lỗ chân lông, mang lại cho bạn làn da mịn màng hơn trông thấy.",
+                "product_image": "https://media.hcdn.vn/catalog/product/f/a/facebook-dynamic-mat-na-dat-set-kiehl-s-28ml-1695892512_img_80x80_d200c5_fit_center.jpg",
+                "product_link": "https://hasaki.vn/san-pham/mat-na-dat-set-kiehl-s-28ml-106277.html"
+            },
+            {
+                "product_name": "Tinh chất bí đao Cocoon Winter Melon Serum",
+                "product_description": "Tinh Chất Bí Đao Cocoon Winter Melon Serum 70ml là dòng sản phẩm chăm sóc da mụn của thương hiệu mỹ phẩm thuần chay Cocoon xuất xứ Việt Nam. Sản phẩm chứa các thành phần từ thực vật làm chủ đạo gồm chiết xuất bí đao, rau má, tràm trà và được bổ sung thêm 7% Niacinamide (vitamin B3) giúp hỗ trợ phục hồi tình trạng da mụn viêm và ửng đỏ hiệu quả, mang lại làn da thông thoáng và sáng mịn màng.",
+                "product_image": "https://media.hcdn.vn/catalog/product/p/r/promotions-auto-tinh-chat-bi-dao-cocoon-lam-giam-mun-mo-tham-70ml-moi_qrZYiJfQ3jguMykB_img_50x50_6fe371_fit_center.png",
+                "product_link": "https://hasaki.vn/san-pham/tinh-chat-bi-dao-cocoon-lam-giam-mun-mo-tham-70ml-moi-96811.html"
+            }
+        ]
+    }
+}
