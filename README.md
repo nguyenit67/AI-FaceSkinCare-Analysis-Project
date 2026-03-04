@@ -13,7 +13,7 @@
 
 BeautiQ combines cutting-edge AI/ML with a user-friendly interface to bring professional skincare analysis to everyone. Take a photo of your face — the app analyzes your skin conditions and recommends the most suitable beauty products for your skin type.
 
-Beyond personal use, BeautiQ also supports professional **Spa and Clinic management**, making it a versatile tool for both consumers and beauty professionals across Vietnam.
+Beyond its core AI skin analysis, BeautiQ also supports professional **Spa and Clinic management**, providing a versatile solution for beauty businesses across Vietnam.
 
 ---
 
@@ -21,7 +21,7 @@ Beyond personal use, BeautiQ also supports professional **Spa and Clinic managem
 
 - 📱 **Accurate Skin Analysis with Just One Shot** — Capture a selfie and instantly receive a detailed analysis of your skin conditions (acne, dark circles, oily skin, etc.).
 - 🎯 **Personalized Product Recommendations** — Get product suggestions tailored specifically to your skin type and detected conditions.
-- 💼 **Spa/Clinic Management Support** — Professional tools to help Spas and Clinics manage client skincare consultations (see [Spa/Clinic backend repo](https://github.com/Nagimaki/sever_exe201)).
+- 💼 **Spa/Clinic Management Support** — Professional tools to help Spas and Clinics manage employee and commission (see [Spa/Clinic backend repo](https://github.com/Nagimaki/sever_exe201)).
 - 📊 **Condition Probability Display** — Visual progress bars show the probability of each detected skin condition.
 
 ---
