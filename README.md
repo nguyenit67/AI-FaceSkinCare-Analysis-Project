@@ -5,12 +5,13 @@
 **BeautiQ** is a pioneering beauty application in Vietnam, integrating AI/Machine Learning technology to deliver accurate skin analysis and personalized skincare solutions.
 
 🌐 **Website**: [https://wearebeautiq.vercel.app/](https://wearebeautiq.vercel.app/)
+📲 **Play Store**: [BeautiQ on Google Play](https://play.google.com/store/apps/details?id=com.fpt.faceskincare)
 
 ---
 
 ## About BeautiQ
 
-BeautiQ combines cutting-edge AI/ML with a user-friendly interface to bring professional skincare analysis to everyone. Upload a picture of your face or take a selfie — the app analyzes your skin conditions and recommends the most suitable beauty products for your skin type.
+BeautiQ combines cutting-edge AI/ML with a user-friendly interface to bring professional skincare analysis to everyone. Take a photo of your face — the app analyzes your skin conditions and recommends the most suitable beauty products for your skin type.
 
 Beyond personal use, BeautiQ also supports professional **Spa and Clinic management**, making it a versatile tool for both consumers and beauty professionals across Vietnam.
 
@@ -18,12 +19,22 @@ Beyond personal use, BeautiQ also supports professional **Spa and Clinic managem
 
 ## Key Features
 
-- 📱 **Accurate Skin Analysis with Just One Shot** — Upload or capture a selfie and instantly receive a detailed analysis of your skin conditions (acne, dark circles, oily skin, etc.).
+- 📱 **Accurate Skin Analysis with Just One Shot** — Capture a selfie and instantly receive a detailed analysis of your skin conditions (acne, dark circles, oily skin, etc.).
 - 🎯 **Personalized Product Recommendations** — Get product suggestions tailored specifically to your skin type and detected conditions.
-- 💼 **Spa/Clinic Management Support** — Built-in tools to help beauty professionals manage client skincare consultations efficiently.
-- 🤖 **Generative AI Skincare Chatbot** — Ask follow-up questions about your skin analysis or product recommendations, powered by a fine-tuned **"gemini-1.5-flash"** AI model.
+- 💼 **Spa/Clinic Management Support** — Professional tools to help Spas and Clinics manage client skincare consultations (see [Spa/Clinic backend repo](https://github.com/Nagimaki/sever_exe201)).
 - 📊 **Condition Probability Display** — Visual progress bars show the probability of each detected skin condition.
-- 📱 **Responsive Design** — Styled with Bootstrap for a seamless experience across desktop and mobile devices.
+
+---
+
+## Repository Structure
+
+This project is split across multiple repositories and branches:
+
+| Component | Location | Description |
+|---|---|---|
+| **Skin Analysis & Recommendations Backend** | [`master` branch](https://github.com/nguyenit67/AI-FaceSkinCare-Analysis-Project) (this repo) | Flask API for ML-based skin analysis and product recommendations |
+| **Mobile App (Flutter)** | [`app` branch](https://github.com/nguyenit67/AI-FaceSkinCare-Analysis-Project/tree/app) | Flutter mobile application, published on Google Play |
+| **Spa/Clinic Management Backend** | [Nagimaki/sever_exe201](https://github.com/Nagimaki/sever_exe201) | Backend service for Spa and Clinic management features |
 
 ---
 
@@ -35,23 +46,11 @@ Beyond personal use, BeautiQ also supports professional **Spa and Clinic managem
 
 https://youtu.be/cI56twvRbac?si=Ugb5XMfyLSvP2fDr
 
-## Screen Recordings
-
-1. On Big Screen
-
-https://github.com/user-attachments/assets/09df9121-2b9d-4f87-86d3-2b7182b7b30f
-
-
-2. On Small Screen
-
-https://github.com/user-attachments/assets/32c700de-4692-4915-8172-d95d9a64157f
-
-
 ---
 
-## Setup
+## Setup (Backend)
 
-Follow the instructions below to set up the project locally.
+Follow the instructions below to set up the backend locally.
 
 1. Clone the repository:
 
@@ -60,14 +59,7 @@ Follow the instructions below to set up the project locally.
    cd AI-FaceSkinCare-Analysis-Project/
    ```
 
-2. Install React dependencies:
-
-   ```bash
-   npm install
-   npm start  # To start the React app
-   ```
-
-3. Navigate to the backend directory and set up the Python environment:
+2. Navigate to the backend directory and set up the Python environment:
 
    ```bash
    cd mlmodel_flask
@@ -76,13 +68,13 @@ Follow the instructions below to set up the project locally.
    .\venv\Scripts\activate  # For Windows
    ```
 
-4. Install backend dependencies:
+3. Install backend dependencies:
 
    ```bash
    pip install -r requirements.txt
    ```
 
-5. Start the Flask backend:
+4. Start the Flask backend:
 
    ```bash
    python app.py
@@ -90,22 +82,20 @@ Follow the instructions below to set up the project locally.
    gunicorn -w 4 -b 0.0.0.0:5000 app:app
    ```
 
+For the Flutter mobile app setup, see the [`app` branch](https://github.com/nguyenit67/AI-FaceSkinCare-Analysis-Project/tree/app).
+
 ---
 
-## Frontend
+## Frontend (Mobile App)
 
-- **React Application**: Built using Create React App.
-- **Bootstrap Styling**: Incorporated Bootstrap to improve styling and responsiveness across devices.
-- **Image Upload and Display**: Users can upload images for analysis using an `<input type="file">` element. The uploaded image and analysis results are displayed on the frontend.
-- **Selfie Capture**: On mobile devices, users can take a selfie directly within the app using the front-facing camera.
-- **POST Request to Backend**: A POST request is sent from the frontend to the Flask server for image prediction.
+- **Flutter Application**: The mobile frontend is built with Flutter and available on the [`app` branch](https://github.com/nguyenit67/AI-FaceSkinCare-Analysis-Project/tree/app).
+- **Published on Google Play**: [BeautiQ on Google Play](https://play.google.com/store/apps/details?id=com.fpt.faceskincare)
+- **Selfie Capture**: Users can take a selfie directly within the app for instant skin analysis.
+- **POST Request to Backend**: Sends images to the Flask backend for skin analysis and recommendations.
 
 ## Backend
 
 - **Flask API**: A Flask server handles image prediction and provides product recommendations based on skin analysis.
-- **MongoDB Database**: Product recommendations, including product names, images, and links for various facial conditions, are stored and retrieved from a MongoDB database.
-- **Generative AI Integration**: Integrated the "gemini-1.5-flash" model to handle user queries related to skin analysis and product recommendations.
-  - The model has been fine-tuned to provide expert and concise advice on skincare routines, answer questions in a friendly tone, and ask for additional details when necessary.
 - **Deployed on AWS Lightsail**: The Flask server is hosted on AWS Lightsail for reliable backend performance.
 
 ## AI Model
@@ -137,9 +127,8 @@ Follow the instructions below to set up the project locally.
 
 ## Integration
 
-- **Frontend to Backend**: Integrated the React frontend and Flask backend using a POST request. When a user uploads an image, it is sent to the Flask backend for analysis.
-- **Chatbot Integration**: Added a generative AI chatbot that allows users to ask follow-up questions about their skin analysis and get additional product recommendations.
-- **Result Display**: The React app dynamically displays the analysis result and recommended products received from the Flask server in a tabular format.
+- **Flutter App to Backend**: The Flutter mobile app sends a POST request with the captured image to the Flask backend for analysis.
+- **Result Display**: The app dynamically displays the analysis result and recommended products received from the Flask server.
 
 ## Future Improvements
 
