@@ -38,14 +38,11 @@ This project is split across multiple repositories and branches:
 
 ---
 
-## Live Website
+## Screenshots
 
-[https://wearebeautiq.vercel.app/](https://wearebeautiq.vercel.app/)
-
-## Demonstration
-
-https://youtu.be/cI56twvRbac?si=Ugb5XMfyLSvP2fDr
-
+| One-shot Skin Analysis | Spa/Clinic Management |
+|-----------------------|-----------------------|
+| ![](https://wearebeautiq.vercel.app/images/app_skin_diagnosis.jpg) | ![](https://wearebeautiq.vercel.app/images/app_employee_list.jpg) |
 ---
 
 ## Setup (Backend)
