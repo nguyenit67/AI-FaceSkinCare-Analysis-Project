@@ -1,20 +1,35 @@
-# AI Website for Facial Feature Analysis with a tuned Generative AI Chatbot that allows users to clarify any skincare-related questions.
+# BeautiQ – AI Face Skincare Analysis
 
-Upload a picture of your face or take a selfie, this application provides beauty product recommendations based on facial features and skin analysis using ML. It also provides users with the ability to clarify any skincare-related questions with the help of a fine-tuned "gemini-1.5-flash" generative AI model.
+> 📸 **"Take a photo of your skin - BeautiQ takes care of everything!"**
 
-## Features
+**BeautiQ** is a pioneering beauty application in Vietnam, integrating AI/Machine Learning technology to deliver accurate skin analysis and personalized skincare solutions.
 
-- **AI-Driven Facial Feature Extraction**: Uses a machine learning model to analyze facial features and skin conditions.
-- **Beauty Product Recommendations**: Recommends beauty products based on facial analysis results.
-- **Generative AI Chatbot**: Users can ask clarifying questions about skin conditions or product recommendations, powered by a fine-tuned **"gemini-1.5-flash" generative AI** model.
-- **Bootstrap Styling**: Frontend is styled using Bootstrap for a modern, responsive design.
-- **Frontend Hosting**: Deployed on GitHub Pages for easy access.
-- **Backend Hosting**: Flask backend hosted on AWS Lightsail for handling predictions and chatbot responses.
-- **Database**: Using MongoDB database to get recommendations and images
+🌐 **Website**: [https://wearebeautiq.vercel.app/](https://wearebeautiq.vercel.app/)
+
+---
+
+## About BeautiQ
+
+BeautiQ combines cutting-edge AI/ML with a user-friendly interface to bring professional skincare analysis to everyone. Upload a picture of your face or take a selfie — the app analyzes your skin conditions and recommends the most suitable beauty products for your skin type.
+
+Beyond personal use, BeautiQ also supports professional **Spa and Clinic management**, making it a versatile tool for both consumers and beauty professionals across Vietnam.
+
+---
+
+## Key Features
+
+- 📱 **Accurate Skin Analysis with Just One Shot** — Upload or capture a selfie and instantly receive a detailed analysis of your skin conditions (acne, dark circles, oily skin, etc.).
+- 🎯 **Personalized Product Recommendations** — Get product suggestions tailored specifically to your skin type and detected conditions.
+- 💼 **Spa/Clinic Management Support** — Built-in tools to help beauty professionals manage client skincare consultations efficiently.
+- 🤖 **Generative AI Skincare Chatbot** — Ask follow-up questions about your skin analysis or product recommendations, powered by a fine-tuned **"gemini-1.5-flash"** AI model.
+- 📊 **Condition Probability Display** — Visual progress bars show the probability of each detected skin condition.
+- 📱 **Responsive Design** — Styled with Bootstrap for a seamless experience across desktop and mobile devices.
+
+---
 
 ## Live Website
 
-https://nobita006.github.io/facial-analysis-app/
+[https://wearebeautiq.vercel.app/](https://wearebeautiq.vercel.app/)
 
 ## Demonstration
 
@@ -32,6 +47,8 @@ https://github.com/user-attachments/assets/09df9121-2b9d-4f87-86d3-2b7182b7b30f
 https://github.com/user-attachments/assets/32c700de-4692-4915-8172-d95d9a64157f
 
 
+---
+
 ## Setup
 
 Follow the instructions below to set up the project locally.
@@ -39,8 +56,8 @@ Follow the instructions below to set up the project locally.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Nobita006/facial-analysis-app.git
-   cd facial-analysis-app/
+   git clone https://github.com/nguyenit67/AI-FaceSkinCare-Analysis-Project.git
+   cd AI-FaceSkinCare-Analysis-Project/
    ```
 
 2. Install React dependencies:
@@ -53,7 +70,7 @@ Follow the instructions below to set up the project locally.
 3. Navigate to the backend directory and set up the Python environment:
 
    ```bash
-   cd mlmodel
+   cd mlmodel_flask
    python3 -m venv venv
    source venv/bin/activate  # For Linux or Mac
    .\venv\Scripts\activate  # For Windows
@@ -73,18 +90,20 @@ Follow the instructions below to set up the project locally.
    gunicorn -w 4 -b 0.0.0.0:5000 app:app
    ```
 
+---
+
 ## Frontend
 
 - **React Application**: Built using Create React App.
 - **Bootstrap Styling**: Incorporated Bootstrap to improve styling and responsiveness across devices.
 - **Image Upload and Display**: Users can upload images for analysis using an `<input type="file">` element. The uploaded image and analysis results are displayed on the frontend.
+- **Selfie Capture**: On mobile devices, users can take a selfie directly within the app using the front-facing camera.
 - **POST Request to Backend**: A POST request is sent from the frontend to the Flask server for image prediction.
-- **Deployed on GitHub Pages**: Deployed using `npm run deploy -- -m "Deploy message"`
 
 ## Backend
 
 - **Flask API**: A Flask server handles image prediction and provides product recommendations based on skin analysis.
-- **MongoDB Database**: Product recommendations, including product names, images, and links for various facial conditions, are now stored and retrieved from a MongoDB database, replacing the previous `recommendation.json` file.
+- **MongoDB Database**: Product recommendations, including product names, images, and links for various facial conditions, are stored and retrieved from a MongoDB database.
 - **Generative AI Integration**: Integrated the "gemini-1.5-flash" model to handle user queries related to skin analysis and product recommendations.
   - The model has been fine-tuned to provide expert and concise advice on skincare routines, answer questions in a friendly tone, and ask for additional details when necessary.
 - **Deployed on AWS Lightsail**: The Flask server is hosted on AWS Lightsail for reliable backend performance.
@@ -94,7 +113,6 @@ Follow the instructions below to set up the project locally.
 ### 1. **Setup and Initialization**
 
 - **Environment**: Installed necessary packages, including `fastbook` and `fastai`, to build a machine learning model for skin analysis.
-  
 - **Library Imports**: Imported modules for image processing, data augmentation, and model training from `fastai.vision`.
 
 ### 2. **Data Collection**
@@ -128,4 +146,5 @@ Follow the instructions below to set up the project locally.
 - **Real Product Integration**: Replace dummy product recommendations with real beauty products and dynamic pricing.
 - **User Authentication**: Implement user accounts to save skin analysis history and personalized recommendations.
 - **Multilingual Support**: Add support for multiple languages to cater to a broader user base.
+- **Spa/Clinic Dashboard**: Expand the management tools for beauty professionals with client history and reporting features.
 
